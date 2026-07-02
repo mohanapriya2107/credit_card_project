@@ -1,0 +1,48 @@
+2026-07-02 16:10:24,394 - INFO - Before Constant Technique
+2026-07-02 16:10:24,394 - INFO - Shape: (120000, 11), Columns: Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,395 - INFO - Shape: (30000, 11), Columns: Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,446 - INFO - After Constant Technique
+2026-07-02 16:10:24,446 - INFO - Shape: (120000, 7), Columns: Index(['RevolvingUtilizationOfUnsecuredLines_yeo_trim', 'age_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim',
+       'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,446 - INFO - Shape: (30000, 7), Columns: Index(['RevolvingUtilizationOfUnsecuredLines_yeo_trim', 'age_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim',
+       'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,462 - INFO - After Quasi Constant Technique
+2026-07-02 16:10:24,463 - INFO - Shape: (120000, 5), Columns: Index(['age_yeo_trim', 'DebtRatio_yeo_trim',
+       'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,463 - INFO - Shape: (30000, 5), Columns: Index(['age_yeo_trim', 'DebtRatio_yeo_trim',
+       'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,463 - INFO - Index(['age_yeo_trim', 'DebtRatio_yeo_trim',
+       'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,480 - INFO - After Hypothesis Testing
+2026-07-02 16:10:24,481 - INFO - Shape: (120000, 4), Columns: Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,481 - INFO - Shape: (30000, 4), Columns: Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')

@@ -1,0 +1,20 @@
+2026-07-02 16:10:24,388 - INFO - =====Train Dataset After Logic ======
+2026-07-02 16:10:24,388 - INFO - (120000, 11) : 
+ : Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,388 - INFO - =====Test Dataset After Logic======
+2026-07-02 16:10:24,389 - INFO - (30000, 11) : 
+ : Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')

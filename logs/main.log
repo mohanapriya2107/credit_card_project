@@ -1,0 +1,405 @@
+2026-07-02 16:10:18,437 - INFO - (150002, 18)
+2026-07-02 16:10:18,462 - INFO - NPA Status                                  2
+RevolvingUtilizationOfUnsecuredLines        2
+age                                         2
+Gender                                      2
+Region                                      2
+MonthlyIncome                           29733
+Rented_OwnHouse                             2
+Occupation                                  2
+Education                                   2
+NumberOfTime30-59DaysPastDueNotWorse        2
+DebtRatio                                   2
+MonthlyIncome.1                         29733
+NumberOfOpenCreditLinesAndLoans             2
+NumberOfTimes90DaysLate                     2
+NumberRealEstateLoansOrLines                2
+NumberOfTime60-89DaysPastDueNotWorse        2
+NumberOfDependents                       3924
+Good_Bad                                    2
+dtype: int64
+2026-07-02 16:10:18,463 - INFO -         NPA Status  RevolvingUtilizationOfUnsecuredLines   age Gender  ... NumberRealEstateLoansOrLines  NumberOfTime60-89DaysPastDueNotWorse NumberOfDependents Good_Bad
+149997         0.0                              0.246044  58.0   Male  ...                          1.0                                   0.0                  0     Good
+149998         0.0                              0.000000  30.0   Male  ...                          0.0                                   0.0                  0     Good
+149999         0.0                              0.850283  64.0   Male  ...                          2.0                                   0.0                  0     Good
+150000         NaN                                   NaN   NaN    NaN  ...                          NaN                                   NaN               Good      NaN
+150001         NaN                                   NaN   NaN    NaN  ...                          NaN                                   NaN                Bad      NaN
+
+[5 rows x 18 columns]
+2026-07-02 16:10:18,501 - INFO - Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'MonthlyIncome', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio', 'MonthlyIncome.1',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'NumberOfDependents', 'Good_Bad'],
+      dtype='str')
+2026-07-02 16:10:18,528 - INFO - NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           29731
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3924
+Good_Bad                                    0
+dtype: int64
+2026-07-02 16:10:18,601 - INFO - <StringArray>
+['Bad', 'Good']
+Length: 2, dtype: str
+2026-07-02 16:10:18,606 - INFO -         NPA Status  RevolvingUtilizationOfUnsecuredLines   age  Gender  ... NumberRealEstateLoansOrLines  NumberOfTime60-89DaysPastDueNotWorse NumberOfDependents Good_Bad
+0              1.0                              0.766127  45.0    Male  ...                          6.0                                   0.0                2.0        0
+1              0.0                              0.957151  40.0  Female  ...                          0.0                                   0.0                1.0        1
+2              0.0                              0.658180  38.0  Female  ...                          0.0                                   0.0                0.0        1
+3              0.0                              0.233810  30.0  Female  ...                          0.0                                   0.0                0.0        1
+4              0.0                              0.907239  49.0    Male  ...                          1.0                                   0.0                0.0        1
+...            ...                                   ...   ...     ...  ...                          ...                                   ...                ...      ...
+149995         0.0                              0.040674  74.0    Male  ...                          1.0                                   0.0                0.0        1
+149996         0.0                              0.299745  44.0    Male  ...                          1.0                                   0.0                2.0        1
+149997         0.0                              0.246044  58.0    Male  ...                          1.0                                   0.0                0.0        1
+149998         0.0                              0.000000  30.0    Male  ...                          0.0                                   0.0                0.0        1
+149999         0.0                              0.850283  64.0    Male  ...                          2.0                                   0.0                0.0        1
+
+[150000 rows x 17 columns]
+2026-07-02 16:10:18,627 - INFO - Length of X: 150000
+2026-07-02 16:10:18,628 - INFO - X columns are:Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'MonthlyIncome', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'NumberOfDependents'],
+      dtype='str')
+2026-07-02 16:10:18,661 - INFO - (120000, 16)
+2026-07-02 16:10:18,661 - INFO - (30000, 16)
+2026-07-02 16:10:18,661 - INFO - (120000,)
+2026-07-02 16:10:18,661 - INFO - (30000,)
+2026-07-02 16:10:18,661 - INFO - Before handling data:
+2026-07-02 16:10:18,685 - INFO - NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           23827
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3172
+dtype: int64
+2026-07-02 16:10:18,691 - INFO - NPA Status                                 0
+RevolvingUtilizationOfUnsecuredLines       0
+age                                        0
+Gender                                     0
+Region                                     0
+MonthlyIncome                           5904
+Rented_OwnHouse                            0
+Occupation                                 0
+Education                                  0
+NumberOfTime30-59DaysPastDueNotWorse       0
+DebtRatio                                  0
+NumberOfOpenCreditLinesAndLoans            0
+NumberOfTimes90DaysLate                    0
+NumberRealEstateLoansOrLines               0
+NumberOfTime60-89DaysPastDueNotWorse       0
+NumberOfDependents                       752
+dtype: int64
+2026-07-02 16:10:18,750 - INFO - After handling data:
+2026-07-02 16:10:18,767 - INFO - NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_rand                      0
+NumberOfDependents_rand                 0
+dtype: int64
+2026-07-02 16:10:18,773 - INFO - NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_rand                      0
+NumberOfDependents_rand                 0
+dtype: int64
+2026-07-02 16:10:18,774 - INFO - Before separation:
+2026-07-02 16:10:18,774 - INFO - (120000, 16)
+2026-07-02 16:10:18,774 - INFO - (30000, 16)
+2026-07-02 16:10:18,793 - INFO - None
+2026-07-02 16:10:18,795 - INFO - Before separation:
+2026-07-02 16:10:18,795 - INFO - (120000, 11)
+2026-07-02 16:10:18,795 - INFO - (30000, 11)
+2026-07-02 16:10:18,796 - INFO - (120000, 5)
+2026-07-02 16:10:18,796 - INFO - (30000, 5)
+2026-07-02 16:10:18,796 - INFO - =========Train data details===========
+2026-07-02 16:10:18,796 - INFO - Train Numerical columns : 11 : 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_rand', 'NumberOfDependents_rand'],
+      dtype='str')
+2026-07-02 16:10:18,796 - INFO - Train Categorical columns : 5 : 
+ : Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-07-02 16:10:18,796 - INFO - =========Test data details===========
+2026-07-02 16:10:18,797 - INFO - Test Numerical columns : 11 : 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_rand', 'NumberOfDependents_rand'],
+      dtype='str')
+2026-07-02 16:10:18,797 - INFO - Test Categorical columns : 5 : 
+ : Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-07-02 16:10:18,797 - INFO - =====Train Dataset======
+2026-07-02 16:10:18,797 - INFO - (120000, 11) : 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_rand', 'NumberOfDependents_rand'],
+      dtype='str')
+2026-07-02 16:10:18,797 - INFO - =====Test Dataset======
+2026-07-02 16:10:18,797 - INFO - (30000, 11) : 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_rand', 'NumberOfDependents_rand'],
+      dtype='str')
+2026-07-02 16:10:24,389 - INFO - =====Train Dataset VT Outlier ======
+2026-07-02 16:10:24,392 - INFO - (120000, 11) : 
+ : Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str') : 
+ : NPA Status_yeo_trim                              0
+RevolvingUtilizationOfUnsecuredLines_yeo_trim    0
+age_yeo_trim                                     0
+NumberOfTime30-59DaysPastDueNotWorse_yeo_trim    0
+DebtRatio_yeo_trim                               0
+NumberOfOpenCreditLinesAndLoans_yeo_trim         0
+NumberOfTimes90DaysLate_yeo_trim                 0
+NumberRealEstateLoansOrLines_yeo_trim            0
+NumberOfTime60-89DaysPastDueNotWorse_yeo_trim    0
+MonthlyIncome_rand_yeo_trim                      0
+NumberOfDependents_rand_yeo_trim                 0
+dtype: int64
+2026-07-02 16:10:24,392 - INFO - =====Test Dataset VT Outlier ======
+2026-07-02 16:10:24,394 - INFO - (30000, 11) : 
+ : Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str') : 
+ : NPA Status_yeo_trim                              0
+RevolvingUtilizationOfUnsecuredLines_yeo_trim    0
+age_yeo_trim                                     0
+NumberOfTime30-59DaysPastDueNotWorse_yeo_trim    0
+DebtRatio_yeo_trim                               0
+NumberOfOpenCreditLinesAndLoans_yeo_trim         0
+NumberOfTimes90DaysLate_yeo_trim                 0
+NumberRealEstateLoansOrLines_yeo_trim            0
+NumberOfTime60-89DaysPastDueNotWorse_yeo_trim    0
+MonthlyIncome_rand_yeo_trim                      0
+NumberOfDependents_rand_yeo_trim                 0
+dtype: int64
+2026-07-02 16:10:24,394 - INFO - Before Feature Selection:
+2026-07-02 16:10:24,394 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,394 - INFO - Training data shape is (120000, 11) : 
+ Training columns are: 
+Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,394 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,394 - INFO - Testing data shape is (30000, 11) : 
+ Testing columns are: 
+: Index(['NPA Status_yeo_trim', 'RevolvingUtilizationOfUnsecuredLines_yeo_trim',
+       'age_yeo_trim', 'NumberOfTime30-59DaysPastDueNotWorse_yeo_trim',
+       'DebtRatio_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberOfTimes90DaysLate_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_yeo_trim',
+       'MonthlyIncome_rand_yeo_trim', 'NumberOfDependents_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,481 - INFO - After Feature Selection:
+2026-07-02 16:10:24,482 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,482 - INFO - Training data shape is (120000, 4) : 
+ Training columns are: 
+Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,485 - INFO - age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_rand_yeo_trim                 0
+dtype: int64
+2026-07-02 16:10:24,486 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,486 - INFO - Testing data shape is (30000, 4) : 
+ Testing columns are: 
+: Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim'],
+      dtype='str')
+2026-07-02 16:10:24,488 - INFO - age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_rand_yeo_trim                 0
+dtype: int64
+2026-07-02 16:10:24,488 - INFO - Before One hot Encoding:
+2026-07-02 16:10:24,488 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,489 - INFO - Training data shape is (120000, 5) : 
+ Training columns are: 
+Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-07-02 16:10:24,489 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,489 - INFO - Testing data shape is (30000, 5) : 
+ Testing columns are: 
+Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-07-02 16:10:24,609 - INFO - After One hot Encoding:
+2026-07-02 16:10:24,609 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,609 - INFO - Training data shape is (120000, 8) : 
+ Training columns are: 
+Index(['Rented_OwnHouse', 'Occupation', 'Education', 'Gender_Male',
+       'Region_East', 'Region_North', 'Region_South', 'Region_West'],
+      dtype='str')
+2026-07-02 16:10:24,609 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,609 - INFO - Testing data shape is (30000, 8) : 
+ Testing columns are: 
+Index(['Rented_OwnHouse', 'Occupation', 'Education', 'Gender_Male',
+       'Region_East', 'Region_North', 'Region_South', 'Region_West'],
+      dtype='str')
+2026-07-02 16:10:24,696 - INFO - After Ordinal Encoding:
+2026-07-02 16:10:24,696 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,696 - INFO - Training data shape is (120000, 8) : 
+ Training columns are: 
+Index(['Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='str')
+2026-07-02 16:10:24,697 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,697 - INFO - Testing data shape is (30000, 8) : 
+ Testing columns are: 
+Index(['Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='str')
+2026-07-02 16:10:24,697 - INFO - After Merging Numerical and Categorical Data:
+2026-07-02 16:10:24,697 - INFO - =====Train Dataset======
+2026-07-02 16:10:24,697 - INFO - The shape of Training Data set is :(120000, 12)
+2026-07-02 16:10:24,697 - INFO - The columns in Training Dataset is:Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim',
+       'Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='str')
+2026-07-02 16:10:24,705 - INFO - First 5 columns of training Dataset is:        age_yeo_trim  NumberOfOpenCreditLinesAndLoans_yeo_trim  NumberRealEstateLoansOrLines_yeo_trim  MonthlyIncome_rand_yeo_trim  Gender_Male
+0          17.585220                                  3.609099                               0.957525                    29.502758          0.0
+1          15.821226                                  6.130420                               0.635081                    69.893765          1.0
+2          17.585220                                  2.529218                               0.957525                    49.330157          1.0
+3          14.497344                                  0.788705                               0.000000                    43.009650          0.0
+4          21.090956                                  3.609099                               0.957525                    69.893765          1.0
+...              ...                                       ...                                    ...                          ...          ...
+119995     15.821226                                  0.788705                               0.000000                    40.040640          1.0
+119996     15.298682                                  1.804433                               0.000000                    59.658817          0.0
+119997     16.840855                                  4.045941                               0.000000                    69.893765          1.0
+119998     12.533013                                  3.112532                               0.000000                    58.039731          0.0
+119999     13.672933                                  2.529218                               0.000000                    41.807668          1.0
+
+[120000 rows x 5 columns]
+2026-07-02 16:10:24,708 - INFO - Is null values present or not:age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_rand_yeo_trim                 0
+Gender_Male                                 0
+Region_East                                 0
+Region_North                                0
+Region_South                                0
+Region_West                                 0
+Rented_OwnHouse_res                         0
+Occupation_res                              0
+Education_res                               0
+dtype: int64
+2026-07-02 16:10:24,708 - INFO - =====Test Dataset======
+2026-07-02 16:10:24,708 - INFO - The shape of Testing Data set is :(30000, 12)
+2026-07-02 16:10:24,708 - INFO - The columns in Testing Dataset is:Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim', 'MonthlyIncome_rand_yeo_trim',
+       'Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='str')
+2026-07-02 16:10:24,713 - INFO - First 5 columns of testing Dataset is:       age_yeo_trim  NumberOfOpenCreditLinesAndLoans_yeo_trim  NumberRealEstateLoansOrLines_yeo_trim  MonthlyIncome_rand_yeo_trim  Gender_Male
+0         14.420755                                  4.047883                               1.189437                    54.917184          1.0
+1         21.059413                                  3.610689                               0.972388                    44.780862          1.0
+2         15.112026                                  1.804889                               0.641389                    36.670762          1.0
+3         18.734128                                  1.351760                               0.641389                    69.310609          0.0
+4         19.133093                                  4.624149                               0.641389                    59.530093          0.0
+...             ...                                       ...                                    ...                          ...          ...
+29995     16.658694                                  3.610689                               0.641389                    61.140492          1.0
+29996     17.085417                                  4.047883                               0.000000                    42.652667          1.0
+29997     19.916757                                  4.249211                               1.348303                    92.460875          1.0
+29998     13.224270                                  3.610689                               0.641389                    62.149678          1.0
+29999     16.658694                                  3.610689                               0.641389                    40.707884          1.0
+
+[30000 rows x 5 columns]
+2026-07-02 16:10:24,714 - INFO - Is null values present or not:age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_rand_yeo_trim                 0
+Gender_Male                                 0
+Region_East                                 0
+Region_North                                0
+Region_South                                0
+Region_West                                 0
+Rented_OwnHouse_res                         0
+Occupation_res                              0
+Education_res                               0
+dtype: int64
+2026-07-02 16:10:24,719 - INFO - No.of Good Columns:112001
+2026-07-02 16:10:24,725 - INFO - No.of Bad Columns:7999
+2026-07-02 16:10:24,725 - INFO - (120000,)
+2026-07-02 16:10:24,725 - INFO - ========Training Dataset Size before Data Balancing========
+2026-07-02 16:10:24,725 - INFO - The shape of training Dataset is:(120000, 12)
+2026-07-02 16:10:24,905 - INFO - No.of Good Columns:112001
+2026-07-02 16:10:24,914 - INFO - No.of Bad Columns:112001
+2026-07-02 16:10:24,914 - INFO - (120000,)
+2026-07-02 16:10:24,915 - INFO - ========Training Dataset Size after Data Balancing========
+2026-07-02 16:10:24,915 - INFO - The shape of training Dataset is:(224002, 12)

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credit Risk Prediction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+}
+
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#333;
+    font-size:34px;
+}
+
+.header p{
+    color:#777;
+    margin-top:10px;
+}
+
+form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    font-weight:600;
+    margin-bottom:8px;
+    color:#444;
+}
+
+input{
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+    font-size:15px;
+}
+
+input:focus{
+    border-color:#667eea;
+    box-shadow:0 0 10px rgba(102,126,234,.3);
+}
+
+button{
+    grid-column:1/-1;
+    padding:16px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+.result{
+    margin-top:30px;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-size:22px;
+    font-weight:600;
+    background:#e8fff0;
+    color:#008a3d;
+    border-left:6px solid #00b050;
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    color:#777;
+    font-size:14px;
+}
+
+@media(max-width:768px){
+
+.card{
+    padding:25px;
+}
+
+.header h1{
+    font-size:28px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="header">
+<h1>🏦 Credit Risk Prediction</h1>
+<p>Enter customer details to predict credit eligibility using the Machine Learning model.</p>
+</div>
+
+<form method="POST">
+
+<div class="form-group">
+<label>👤 Age</label>
+<input type="number" name="Age" step="any" placeholder="Enter Age" required>
+</div>
+
+<div class="form-group">
+<label>💳 Open Credit Lines & Loans</label>
+<input type="number" name="NumberOfOpenCreditLinesAndLoans" step="any" placeholder="Enter Number" required>
+</div>
+
+<div class="form-group">
+<label>🏠 Real Estate Loans</label>
+<input type="number" name="NumberRealEstateLoansOrLines" step="any" placeholder="Enter Number" required>
+</div>
+
+<div class="form-group">
+<label>💰 Monthly Income</label>
+<input type="number" name="MonthlyIncome_replaced" step="any" placeholder="Monthly Income" required>
+</div>
+
+<div class="form-group">
+<label>👨 Gender (Male=1, Female=0)</label>
+<input type="number" name="Gender_Male" placeholder="0 or 1" required>
+</div>
+
+<div class="form-group">
+<label>🌍 Region East</label>
+<input type="number" name="Region_East" placeholder="0 or 1" required>
+</div>
+
+<div class="form-group">
+<label>🌍 Region North</label>
+<input type="number" name="Region_North" placeholder="0 or 1" required>
+</div>
+
+<div class="form-group">
+<label>🌍 Region South</label>
+<input type="number" name="Region_South" placeholder="0 or 1" required>
+</div>
+
+<div class="form-group">
+<label>🌍 Region West</label>
+<input type="number" name="Region_West" placeholder="0 or 1" required>
+</div>
+
+<div class="form-group">
+<label>🏡 Rented / Own House</label>
+<input type="number" name="Rented_OwnHouse_con" step="any" placeholder="Encoded Value" required>
+</div>
+
+<div class="form-group">
+<label>💼 Occupation</label>
+<input type="number" name="Occupation_con" step="any" placeholder="Encoded Value" required>
+</div>
+
+<div class="form-group">
+<label>🎓 Education</label>
+<input type="number" name="Education_con" step="any" placeholder="Encoded Value" required>
+</div>
+
+<button type="submit">🔍 Predict Credit Risk</button>
+
+</form>
+
+{% if prediction is not none %}
+
+<div class="result">
+
+Prediction Result :
+<strong>{{ prediction }}</strong>
+
+</div>
+
+{% endif %}
+
+<div class="footer">
+Machine Learning Based Credit Risk Prediction System
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
